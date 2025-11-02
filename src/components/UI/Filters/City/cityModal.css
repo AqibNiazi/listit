@@ -1,0 +1,16 @@
+.cityModal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cityModal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.cityModal::-webkit-scrollbar-thumb {
+  background-color: #a2b615;
+  border-radius: 10px;
+}
+
+.cityModal::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

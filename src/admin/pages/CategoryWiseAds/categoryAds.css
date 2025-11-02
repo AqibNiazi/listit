@@ -1,0 +1,8 @@
+.categoryWiseAdMain {
+    height: calc(100vh - 114px);
+}
+
+.categoryCollapseMain {
+    height: calc(100vh - 190px);
+    overflow-y: auto;
+}

@@ -1,0 +1,65 @@
+.custom-overlay .ant-popover-inner {
+  padding: 0 !important;
+
+  width: max-content;
+  height: 100%;
+}
+.custom-overlay {
+  margin: 0 !important;
+}
+.custom-overlay-other {
+  margin: 0 !important;
+}
+.custom-overlay-other .ant-popover-inner {
+  padding: 0 !important;
+  height: inherit;
+}
+.custom-overlay-other .ant-popover-inner-content {
+  background-color: #c7da3d26;
+}
+.mainMotorContentMain {
+  position: relative;
+  height: 500px;
+}
+.otherContent {
+  position: absolute;
+  min-width: fit-content;
+  top: 0;
+  left: 243px;
+  height: 100%;
+}
+.otherContentchildMain {
+  height: 100%;
+  background-color: #ffff;
+  min-width: 300px;
+  max-width: max-content;
+}
+.otherModalContent {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(max-content, 170px));
+  grid-auto-flow: column;
+  grid-auto-columns: 25%;
+  column-gap: 35px;
+  align-items: start;
+  overflow-x: auto;
+}
+.grid-column {
+  display: grid;
+  /* grid-template-rows: repeat(5, 100px); */
+  row-gap: 14px;
+  column-gap: 12px;
+}
+.grid-item {
+  font-family: "Montserrat";
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0em;
+
+}
+.grid-item {
+  cursor: pointer;
+}
+.grid-item:hover {
+  color: #a2b615;
+}

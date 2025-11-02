@@ -1,0 +1,47 @@
+.emailtemplateMain {
+    height: calc(100vh - 95px);
+    background: white;
+    margin-top: 5px;
+    padding: 8px 25px;
+}
+
+.tableWrapperEmail {
+    height: calc(100vh - 160px);
+    /* padding-top: 24px; */
+    overflow: auto;
+}
+
+.tableWrapperEmail table {
+    width: 100%;
+
+}
+
+.tableWrapperEmail table th,
+.tableWrapperEmail table td {
+    text-align: left;
+    border: 1px solid rgb(0, 0, 0);
+    border-collapse: collapse;
+}
+
+.tableWrapperEmail table th {
+    background-color: #a2b61533;
+    font-family: Montserrat;
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: center;
+    padding: 18px 0;
+}
+
+.tableWrapperEmail table td {
+    font-family: Montserrat;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0em;
+    text-align: center;
+    padding: 16px 0;
+}

@@ -1,0 +1,43 @@
+.allmembersMain {
+  margin-top: 15px;
+}
+
+.allmembersHead {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.allmembersbelow {
+  /* background-color: #fff; */
+}
+
+.allmembersBelowTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.allmembersBelowBottom {
+  height: calc(100vh - 160px);
+}
+.allmemberscustomFormItem {
+  margin-bottom: 26px !important;
+}
+.allmemberscustomFormItem .ant-form-item-label,
+.allmemberscustomFormItemSelect .ant-form-item-label {
+  margin-bottom: 2px;
+  padding: 0;
+}
+.allmemberscustomFormItemSelect {
+  margin-bottom: 8px;
+}
+.allmemberscustomFormItem .ant-form-item-required,
+.allmemberscustomFormItemSelect .ant-form-item-required {
+  font-size: 16px !important;
+}
+.adminModal .ant-modal-content {
+  border-radius: 16px !important;
+}
+
+.editAdminpopover .ant-popover-inner {
+  padding: 0 !important;
+}

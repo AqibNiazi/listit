@@ -1,0 +1,11 @@
+.allUserAdsWrapper {
+  height: calc(100% - 78px);
+  /* border: 2px solid black; */
+}
+.allUserAdsMain {
+  background-color: #fff;
+  height: calc(100% - 240px);
+  padding: 2px 8px;
+  margin-top: 10px;
+  overflow: auto;
+}

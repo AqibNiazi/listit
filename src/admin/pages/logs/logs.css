@@ -1,0 +1,42 @@
+.allLogsMain {
+  height: calc(100vh - 120px);
+}
+
+.allLogsBelowBottom {
+  height: calc(100vh - 200px);
+}
+
+.tableWrapperLogs table {
+  width: 100%;
+}
+.tableWrapperLogs table th,
+.tableWrapperLogs table td {
+  text-align: left;
+  border: 1px solid rgb(0, 0, 0);
+  border-collapse: collapse;
+}
+.tableWrapperLogs table th {
+  background-color: #a2b61533;
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0em;
+  text-align: center;
+  padding: 18px 0;
+}
+.tableWrapperLogs table td {
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0em;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.tableWrapperLogs {
+  height: calc(100vh - 280px);
+  padding-top: 24px;
+  overflow: auto;
+}

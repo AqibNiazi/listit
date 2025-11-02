@@ -1,0 +1,100 @@
+.layoutMain {
+  height: 99vh;
+  overflow: auto;
+}
+
+.layoutRight {
+  width: 100%;
+  margin: 0 auto;
+  background-color: #f3f0f0c0;
+  background-color: #F8F8F8;
+  height: 96vh;
+  padding: 0 30px;
+  /* border: 1px solid rgb(19, 19, 19); */
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.hamburgerIcon {
+  font-size: 30px;
+  cursor: pointer;
+  display: none;
+}
+
+.profile {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  margin-left: auto;
+}
+
+.sidebarCol {
+  height: 99vh;
+  overflow: auto;
+}
+
+.sidecontainer {
+  height: 79%;
+  /* overflow: hidden; */
+  /* border: 1px solid black; */
+}
+
+.sideheadwrapper {
+  padding: 12px 0 20px;
+}
+
+.sidecontainerHeading,
+.rightContainerhead h1 {
+  font-size: 30px !important;
+  line-height: 20px !important;
+  font-weight: 600 !important;
+  font-family: Inter !important;
+  color: #a2b615 !important;
+}
+
+.rightContainerhead button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--opacity-20, rgba(162, 182, 21, 0.2));
+  color: #a2b615;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.sidecontainerbelow {
+  height: 100%;
+  padding: 15px 20px;
+  padding-bottom: 2px;
+}
+
+
+@media (max-width: 1280px) {
+  .sidebarCol {
+    display: none;
+  }
+
+  .hamburgerIcon {
+    display: block;
+  }
+
+  .layoutRight {
+    width: 100%;
+    padding: 0 50px;
+  }
+}
+
+@media (max-width: 660px) {
+  .layoutRight {
+    padding: 0;
+  }
+}

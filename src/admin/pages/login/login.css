@@ -1,0 +1,117 @@
+.AuthMain {
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  overflow: hidden;
+  max-width: 1800px;
+  margin: auto;
+}
+.authMainLeft {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+.authMainRight {
+  flex: 1;
+}
+.AuthBtn button {
+  width: 100%;
+}
+
+.AuthBtn {
+  margin-top: 25px;
+}
+.AuthBtn button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  padding: 13px;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: Montserrat;
+  background-color: #a2b615;
+  color: white;
+  height: 47px;
+}
+
+.AuthBtn button:hover {
+  border: 1px solid #a2b615 !important;
+  background-color: #a2b615 !important;
+  color: white !important;
+}
+.authForm {
+  display: flex;
+  flex-direction: column;
+  min-width: 400px;
+  gap: 26px;
+}
+.AuthlogoWrapper {
+  margin-bottom: 50px;
+}
+.authText {
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-family: Montserrat;
+  color: #000;
+}
+.authLabel {
+  font-size: 14px;
+  font-family: Montserrat;
+  color: #000;
+}
+
+.authMainRight img {
+  width: 100%;
+  height: 100%;
+}
+.authMainRight {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #3498db; /* Set your desired background color */
+}
+.authformitem input {
+  padding: 8px 14px;
+  font-size: 16px;
+  font-family: Montserrat;
+  color: #000;
+}
+.authformitem input#password {
+  padding: 6px 14px;
+  font-size: 16px;
+  font-family: Montserrat;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  /* .authMainRight {
+    display: none;
+  } */
+  .authMainLeft {
+    padding: 0 20px;
+  }
+  .authForm {
+    min-width: 100%;
+  }
+  .authformWrapper {
+    width: 100%;
+  }
+}
+@media (max-width: 625px) {
+  .authMainRight {
+    display: none;
+  }
+  .authMainLeft {
+    padding: 0 20px;
+  }
+  .authForm {
+    min-width: 100%;
+    justify-content: stretch;
+  }
+  .authformWrapper {
+    width: 100%;
+  }
+}

@@ -1,0 +1,9 @@
+.myadCheckboxWrapper .ant-checkbox-inner {
+  /* padding: 12px; */
+  width: 22px;
+  height: 22px;
+}
+.myadCheckboxWrapper .ant-checkbox-inner::after {
+  width: 6px;
+  height: 14px;
+}

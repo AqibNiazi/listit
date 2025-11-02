@@ -1,0 +1,23 @@
+.profileImgWrapper {
+    height: 100px;
+    width: 100px;
+}
+
+.profileImgWrapper img {
+    height: 100%;
+    width: 100%;
+
+}
+
+.profileInfoItem {
+    border-bottom: 1px solid #4D4D4D;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 8px;
+}
+
+.profileFormContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}

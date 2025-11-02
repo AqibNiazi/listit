@@ -1,0 +1,245 @@
+.adsDetailWrapper {
+  /* border: 1px solid black; */
+  height: calc(100% - 60px);
+  max-width: 100%;
+  padding: 20px 0;
+}
+
+.adsDetailHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 15px;
+  /* border: 1px solid black; */
+  /* padding: 0 20px; */
+}
+
+.adsDetailInfo {
+  /* flex: 1; */
+  font-size: 28px;
+  font-weight: 600;
+  font-family: Montserrat;
+  color: #231f20;
+  width: 40ch;
+}
+
+.adsDetailsBtnsWrapper {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.adsDetailsBtnsWrapper button {
+  font-size: 16px;
+  line-height: 125%;
+  font-weight: 600;
+  font-family: Inter;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: none;
+  opacity: none;
+  cursor: pointer;
+}
+
+/* .adsDetailsBtnsWrapper button:nth-child(1) {
+  background-color: #a2b615;
+}
+
+.adsDetailsBtnsWrapper button:nth-child(2) {
+  background-color: #ed3f3f;
+} */
+.btngreen {
+  background-color: #a2b615;
+}
+
+.btnred {
+  background-color: #ed3f3f;
+}
+.btnbad {
+  background-color: #eea950;
+}
+
+.adsDetailbelow {
+  /* border: 1px solid black; */
+  height: calc(100% - 20px);
+  overflow: auto;
+  padding: 0 16px;
+}
+
+.itemsOverview,
+.adDetailUserInfoWrapper,
+.adDetailDescWrapper,
+.addtionalDetailsWrapper,
+.adDetailLocationWapper {
+  margin-top: 40px;
+}
+
+.overviewWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 26px;
+}
+
+.itemOverviewsingle {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itemOverviewName {
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 0em;
+  text-align: center;
+  color: #a2b615;
+}
+
+.itemOverviewValue {
+  font-family: Montserrat;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 29px;
+  letter-spacing: 0em;
+  text-align: center;
+  color: #231f20;
+}
+
+.adDetailOverviewHead {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 24px;
+  color: #231f20;
+  margin-bottom: 20px;
+}
+
+.addtionalDetailsValuesMain {
+  display: flex;
+  flex-direction: column;
+
+  gap: 26px;
+}
+
+.adDetailsDesc p {
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #231f20;
+}
+
+.addtionDetailValuesSingle {
+  display: flex;
+  /* gap: 600px; */
+  justify-content: space-between;
+  border-bottom: 1px solid #c4c4c4;
+  padding-bottom: 16px;
+  gap: 60px;
+}
+
+.addtionDetailValuesSingle p {
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: 0em;
+  color: #231f20;
+}
+
+.addtionDetailValuesSingle p:nth-child(2) {
+  text-align: start;
+  width: 500px;
+  /* margin-right: 200px; */
+}
+
+.adDetailuserinfoMain {
+  background-color: #eaebec;
+  display: flex;
+  align-items: center;
+  padding: 16px 8px;
+  gap: 100px;
+}
+
+.userinfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.userInfodata {
+  display: flex;
+  flex-direction: column;
+}
+
+.userInfoName {
+  font-family: Montserrat;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #231f20;
+}
+
+.userInfodealer {
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #231f20;
+}
+
+.userInfoNumber {
+  border-radius: 5px;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 17px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #ffffff;
+  background-color: #e00028;
+  padding: 8px 14px;
+}
+
+.userInfoModel {
+  border: 1px solid #a2b615;
+  border-radius: 3px;
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 29px;
+  letter-spacing: 0em;
+  text-align: center;
+  color: #a2b615;
+  padding: 8px 12px;
+}
+
+.userInfoPic {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.userInfoPic img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.adDetailLocationWapper p {
+  font-family: Montserrat;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0em;
+  text-align: left;
+  color: #231f20;
+}

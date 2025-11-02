@@ -1,0 +1,92 @@
+.dashboardMain {
+  /* border: 1px solid black; */
+  height: calc(100% - 90px);
+}
+
+.dashboardbelow {
+  margin-top: 80px;
+  overflow: auto;
+  max-height: calc(100% - 100px);
+  min-height: fit-content;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  row-gap: 100px;
+}
+
+.dashboardcard {
+  border-radius: 18px;
+  box-shadow: 0px 20px 20px rgba(196, 196, 196, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 280px;
+  padding: 29px 70px 19px;
+  gap: 15px;
+}
+
+.dashboardcard .dashboardNumber {
+  font-size: 30px;
+  line-height: 20px;
+  font-weight: 600;
+  font-family: Inter;
+  color: #fff;
+}
+
+.dashboardcard .dashboardText {
+  font-size: 18px;
+  line-height: 20px;
+  font-weight: 600;
+  font-family: Inter;
+  color: #fff;
+}
+
+.AllColor {
+  background-color: #a2b615;
+}
+.Active {
+  background: linear-gradient(109.53deg, #eea950 4.18%, #f5c990 96.49%);
+}
+.Pending {
+  background: linear-gradient(109.53deg, #1422a4 4.18%, #979fe9 96.49%);
+}
+.Reported {
+  background: linear-gradient(180deg, #00ccff 0%, #80e5ff 100%);
+}
+.Deleted {
+  background: linear-gradient(109.53deg, #14a48a 4.18%, #b0f5e9 96.49%);
+}
+.Expired {
+  background: linear-gradient(109.53deg, #e31616 4.18%, #f7b1b1 96.49%);
+}
+
+@media (max-width: 1460px) {
+  .dashboardbelow {
+    grid-template-columns: repeat(3, 1fr);
+    /* justify-content: center; */
+    /* justify-items: center; */
+  }
+}
+
+@media (max-width: 930px) {
+  .dashboardbelow {
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+  }
+}
+
+@media (max-width: 660px) {
+  .dashboardbelow {
+    grid-template-columns: repeat(1, 1fr);
+    justify-content: center;
+    justify-items: center;
+    row-gap: 25px;
+  }
+
+  .dashboardcard {
+    width: 100%;
+  }
+
+  .dashboardbelow {
+    padding: 0 6px;
+  }
+}

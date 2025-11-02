@@ -1,0 +1,7 @@
+.bannerImageMain {
+    background: white;
+    height: calc(100vh - 100px);
+    margin-top: 5px;
+    padding: 24px 27px;
+    overflow-y: auto;
+}

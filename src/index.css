@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@100;200;300;400;500;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* * {
+  font-family: "Montserrat" !important;
+} */
+.dynamicUnorderList{
+  list-style-type: disc !important;
+  padding: 1rem;
+}
+.dynamicOrderList{
+  list-style-type:none !important;
+  counter-reset: cupcake !important;
+  padding: 1rem;
+}
+.dynamicOrderList li{
+  counter-increment: cupcake !important;
+}
+.dynamicOrderList li:before{
+  content: counters(cupcake, ".") ". ";
+  font-weight: 700 !important
+}
+
+.ant-input {
+  font-family: "Montserrat" !important;
+}
+.ant-select .ant-select-selector {
+  font-family: "Montserrat", sans-serif !important; /* Set font-family globally for all Ant Design Select components */
+}
+:root {
+  --primary-size: "24px";
+  --secondary-size: "20px";
+}
+body {
+  font-family: "Montserrat", sans-serif !important; /* Use Montserrat font for the entire document */
+}
+
+.pagination {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 3rem;
+  font-size: 1.2rem;
+  gap: 5px;
+}
+
+.pagination .page-num,
+.pagination .next,
+.pagination .previous {
+  padding: 8px 12px; /* Adjust as needed */
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 400;
+  border: 1px solid #a2b615;
+  color: black;
+  /* background-color: white;  */
+  text-decoration: none;
+  display: inline-block;
+}
+
+.pagination .next,
+.pagination .previous {
+  font-size: 1.3rem; /* Slightly bigger labels for next and previous buttons */
+}
+
+.pagination .page-num:hover,
+.pagination .next:hover,
+.pagination .previous:hover {
+  background-color: #a2b615;
+  color: white;
+}
+
+.pagination .active > a {
+  background-color: #a2b615 !important; /* Active link background color */
+  color: white !important; /* Active link text color with !important */
+  border-radius: 4px !important;
+  width: 2.3rem;
+
+  text-align: center;
+
+  /* Add any other styles for the active page */
+}
+
+.pagination .disabled {
+  pointer-events: none;
+  opacity: 0.5; /* Adjust opacity or other styles to visually show it's disabled */
+  /* Add any other styles for disabled buttons */
+}
+
+.listitselect { 
+  text-align: right !important;
+}
+.ant-picker-panel-container {
+  z-index: 10000; /* Adjust the value as needed */
+}

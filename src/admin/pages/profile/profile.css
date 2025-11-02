@@ -1,0 +1,87 @@
+.profileBelow {
+  background-color: #fff;
+  margin-top: 25px;
+  padding: 10px 12px 0 35px;
+}
+
+.profileBtnsWrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profilebtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 12.709px;
+  background: #a2b615;
+  color: white;
+  color: #fff;
+  font-family: Lato;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  padding: 10px 18px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.profileSecuritybelow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 21px;
+}
+
+.changePassMain .security {
+  color: #000;
+  font-family: Lato;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.profileheading,
+.profileinfo {
+  color: #000;
+  font-family: Lato;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.changePassMain {
+  margin-top: 50px;
+}
+
+.profileMain {
+  height: calc(100% - 62px);
+}
+
+.profileBelow {
+  height: calc(100% - 48px);
+}
+
+.profileForm {
+  padding: 8px 4px;
+  height: calc(100% - 40px);
+  overflow: auto;
+}
+.savebtnsMain {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.profileCancelBtn {
+  border-radius: 12.71px;
+  border: 1.5px solid #9a9ab0;
+  font-size: 18px;
+  letter-spacing: 0.01em;
+  font-family: Lato;
+  color: #000;
+  padding: 8px 12px;
+  cursor: pointer;
+  outline: none;
+  background-color: #fff;
+}

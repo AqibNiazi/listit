@@ -1,0 +1,12 @@
+.allAdsWrapperReport {
+  height: calc(100% - 70px);
+  /* border: 2px solid black; */
+}
+
+.allAdsMainReport {
+  background-color: #fff;
+  height: calc(100% - 70px);
+  padding: 2px 8px;
+  margin-top: 10px;
+  overflow: auto;
+}

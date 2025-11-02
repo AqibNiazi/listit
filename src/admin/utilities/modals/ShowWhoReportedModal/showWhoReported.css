@@ -1,0 +1,56 @@
+.ReportedModalTableModal {
+  overflow: auto;
+  max-height: 60vh;
+}
+/* .ReportedModalTableModal table {
+  overflow: auto;
+} */
+.ReportedModalTableModal table {
+  width: 100%;
+}
+.ReportedModalTableModal table th,
+.ReportedModalTableModal table td {
+  text-align: center;
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+.ReportedModalTableModal table th {
+  background-color: #a2b61533;
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0em;
+  text-align: center;
+  padding: 18px 0;
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  opacity: 1;
+}
+.ReportedModalTableModal table td {
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0em;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.ReportedModalTableModal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ReportedModalTableModal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.ReportedModalTableModal::-webkit-scrollbar-thumb {
+  background-color: #a2b615;
+  border-radius: 10px;
+}
+
+.ReportedModalTableModal::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

@@ -1,0 +1,7 @@
+.myCustomEditor .ql-editor {
+  direction: rtl;
+  text-align: right;
+}
+.ql-editor {
+  height: 150px;
+}

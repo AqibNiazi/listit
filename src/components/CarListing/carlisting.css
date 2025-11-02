@@ -1,0 +1,7 @@
+.slickParent .slick-prev,
+.slickParent .slick-next {
+    display: none !important;
+}
+/* .rtl-slider-container .slick-slider{
+    direction: rtl;
+} */

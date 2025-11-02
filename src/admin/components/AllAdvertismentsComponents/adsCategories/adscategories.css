@@ -1,0 +1,41 @@
+.adsCategoriesMain {
+  margin-top: 20px;
+  /* border: 1px solid black; */
+}
+
+.adsSinglecategoryMain {
+  border-radius: 20px;
+  border: 2px solid #231f20;
+  padding: 8px 10px;
+  /* width: fit-content; */
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 5px;
+  font-size: 14px;
+  letter-spacing: -0.03em;
+  line-height: 150%;
+  font-family: Montserrat;
+  color: #231f20;
+  cursor: pointer;
+  text-align: center;
+  outline: none;
+}
+
+.adsSinglecategoryMain span:nth-child(2) {
+  margin-left: 5px;
+}
+
+.selectedCategory {
+  background-color: #a2b615;
+  color: white;
+  border: 1px solid #a2b615;
+}
+
+.adsSinglecategoryMain .adsCategoryName {
+  width: fit-content;
+}
+
+.slick-slide>div {
+  margin-right: 10px;
+}
